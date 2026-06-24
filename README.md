@@ -1,58 +1,30 @@
-# Hi, I'm Mohammed Fazlian 👋
+# Mohammed Fazlian
 
-Cybersecurity graduate (B.E. CSE — IoT, Cybersecurity & Blockchain) based in Bengaluru, India.  
-Hands-on with penetration testing, vulnerability assessment, and enterprise network security.  
-Actively practising on TryHackMe | Open to SOC Analyst, Network Security, and AppSec roles.
+Cybersecurity graduate from Bengaluru. I've spent the last year doing hands-on work in pentesting, vulnerability assessment, and network security — first through projects and labs, then through an internship at Rooman Technology where I got to work on real Nessus reports, Metasploit exploitation, and web app testing with Burp Suite.
 
----
+Currently working through TryHackMe's Cyber Security 101 path and getting into cloud security fundamentals. Looking for SOC Analyst, Network Security, or AppSec roles.
 
-## 🔐 Technical Skills
+## Skills
 
-- **Pentesting & VA:** Metasploit, Burp Suite (Intruder/Repeater), Nmap (NSE), Nessus, OWASP ZAP, Acunetix, Nikto
-- **Web App Security:** SQL Injection, XSS, LFI, Directory Brute-force (Dirbuster), MITM (ARP/DNS Spoofing via Bettercap)
-- **Networking:** Cisco IOS — VLANs, ACLs (Standard/Extended/Named), OSPF, IPSec VPN, IDS/IPS, Firewalls
-- **OSINT & Recon:** Recon-ng, Maltego, Sublist3r, Wireshark, TCPDump, Whois
-- **Cloud:** AWS & GCP fundamentals — IAM, VPC, IaaS/PaaS/SaaS models (NPTEL certified)
-- **Tools & OS:** Kali Linux, Cisco Packet Tracer, DVWA, Metasploitable, Git/GitHub, Python
-- **Frameworks:** MITRE ATT&CK, OWASP Top 10, CIA Triad, GRC
+**Security:** Metasploit, Burp Suite, Nmap, Nessus, OWASP ZAP, Acunetix, Nikto, Wireshark, Bettercap  
+**Networking:** Cisco IOS — VLANs, ACLs, OSPF, IPSec VPN, IDS/IPS, Firewalls  
+**Web Attacks:** SQLi, XSS, LFI, Directory Brute-force, ARP/DNS Spoofing, MITM  
+**Tools & OS:** Kali Linux, Cisco Packet Tracer, DVWA, Metasploitable, Git/GitHub, Python  
+**Cloud:** AWS & GCP basics — IAM, VPC, IaaS/PaaS/SaaS (NPTEL certified)  
+**Frameworks:** MITRE ATT&CK, OWASP Top 10, CIA Triad
 
----
+## Projects
 
-## 🛠️ Projects
+- **Port Scanner** — multi-threaded TCP/UDP scanner in Python using socket programming
+- **Campus Network** — VLAN segmentation, inter-VLAN routing, Extended ACLs, 4-router OSPF topology
+- **IPSec VPN Tunnel** — site-to-site VPN between HO and Datacenter behind ASA firewalls (in progress)
+- **Web App Pentest Lab** — DVWA + Metasploitable, documented SQLi, XSS, LFI findings
 
-**🔒 IPSec VPN Tunnel — HO to Datacenter** *(In Progress)*  
-Site-to-site IPSec VPN between Head Office and Datacenter behind ASA firewalls — IKE Phase 1 & 2, crypto maps, anti-replay protection.
+## Certifications
 
-**🌐 Campus Network — VLAN Segmentation & ACL Hardening**  
-Multi-department campus network with Layer 2 switches, inter-VLAN routing, Extended ACLs, and a 4-router OSPF topology.
+NPTEL — Ethical Hacking, Cloud Computing, Cloud IoT Edge ML | TryHackMe — Active
 
-**🖥️ Multi-threaded Port Scanner — Python**  
-TCP/UDP port scanner built from scratch using socket programming — detects open ports, running services, and banners.
+## Connect
 
-**🧪 Web App Penetration Testing Lab**  
-Isolated lab on DVWA and Metasploitable — exploited UNION-based SQLi, reflected XSS, LFI; discovered 30+ hidden directories with Dirbuster.
-
----
-
-## 🎯 Currently
-
-- 📚 Progressing through **TryHackMe Cyber Security 101** — Wireshark, tcpdump, Nmap, cryptography & hashing
-- ☁️ Building depth in **cloud security** — architecture models, AWS/GCP security fundamentals, NIST 800-53
-- 📱 Exploring **Android security** — OWASP Mobile Top 10, APK structure, permission model
-- 🔓 Open to **SOC Analyst, Network Security Engineer, NOC Engineer, and AppSec** roles
-
----
-
-## 📜 Certifications
-
-- Ethical Hacking — NPTEL (Oct 2024)
-- Cloud Computing — NPTEL (Oct 2024)
-- Cloud IoT Edge ML Foundations — NPTEL (Apr 2025)
-- TryHackMe — Active Learner (2025–Present)
-
----
-
-## 📫 Connect with me
-
-- 🔗 LinkedIn: [linkedin.com/in/mohammed-fazlian](https://linkedin.com/in/mohammed-fazlian)
-- 📧 Email: mdfazlian30@gmail.com
+LinkedIn: linkedin.com/in/mohammed-fazlian  
+Email: mdfazlian30@gmail.com
