@@ -24,7 +24,16 @@ Currently working through TryHackMe's Cyber Security 101 path and getting into c
 
 NPTEL — Ethical Hacking, Cloud Computing, Cloud IoT Edge ML | TryHackMe — Active
 
-## Connect
+## 🏆 TryHackMe
 
-LinkedIn: linkedin.com/in/mohammed-fazlian  
-Email: mdfazlian30@gmail.com
+- Rank: Top 15% globally
+- Badge: Adept [0x7]
+- Completed Rooms: 38
+- Streak: 20 days
+- Profile: https://tryhackme.com/p/mdfazlian30
+
+## 📫 Connect with me
+
+- LinkedIn: [your LinkedIn link here]
+- Email: Mdfazlian30@gmail.com
+- TryHackMe: https://tryhackme.com/p/mdfazlian30
