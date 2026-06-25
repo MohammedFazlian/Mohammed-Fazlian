@@ -34,6 +34,6 @@ NPTEL — Ethical Hacking, Cloud Computing, Cloud IoT Edge ML | TryHackMe — Ac
 
 ## 📫 Connect with me
 
-- LinkedIn: [your LinkedIn link here]
+- LinkedIn:www.linkedin.com/in/mohammed-fazlian-86459b197
 - Email: Mdfazlian30@gmail.com
 - TryHackMe: https://tryhackme.com/p/mdfazlian30
